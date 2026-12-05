@@ -1,6 +1,9 @@
 import { useState, useEffect } from 'react';
 import UtilityCard from './components/UtilityCard';
 import UsageChart from './components/UsageChart';
+import './index.css';
+import './App.css';
+
 
 const INITIAL_DEVICES = [
   { id: 1, name: 'Living Room AC', room: 'Living Room', watts: 1450, isOn: true },
