@@ -1,8 +1,7 @@
 import { useState, useEffect } from 'react';
 import UtilityCard from './components/UtilityCard';
 import UsageChart from './components/UsageChart';
-import './index.css';
-import './App.css';
+
 
 
 const INITIAL_DEVICES = [
